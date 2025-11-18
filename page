@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Kestrel Capital Investments</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #007bff; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        section { padding: 20px; margin: 20px; background-color: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; position: fixed; width: 100%; bottom: 0; }
+        .faq-item { margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kestrel Capital Investments</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="investments.html">Investments</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="team.html">Team</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+    <section>
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <h3>What sectors do you invest in?</h3>
+            <p>We focus on real estate, technology, and sustainable energy.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How can I become an investor?</h3>
+            <p>Contact us via the Contact page for partnership opportunities.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Are there minimum investment requirements?</h3>
+            <p>Yes, typically starting at $100,000; details vary by project.</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2023 Kestrel Capital Investments. All rights reserved.</p>
+    </footer>
+</body>
+</html>
